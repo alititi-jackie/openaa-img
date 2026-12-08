@@ -226,6 +226,13 @@
   {
     "category": "news",
     "categoryName": "新闻图片",
+    "filename": "nyc-basement-legalization.webp",
+    "path": "img/news/nyc-basement-legalization.webp",
+    "url": "https://img.openaa.com/img/news/nyc-basement-legalization.webp"
+  },
+  {
+    "category": "news",
+    "categoryName": "新闻图片",
     "filename": "nyc-free-after-school.webp",
     "path": "img/news/nyc-free-after-school.webp",
     "url": "https://img.openaa.com/img/news/nyc-free-after-school.webp"
